@@ -1,0 +1,29 @@
+.main {
+  width: 100dvw;
+  height: 100dvh;
+}
+
+.page {
+  width: 100%;
+  height: 100%;
+  overflow-y: scroll;
+  display: flex;
+  flex-flow: column nowrap;
+  scroll-snap-type: y mandatory;
+}
+
+.item {
+  
+  scroll-snap-stop: always;
+  scroll-snap-align: center;
+  position: relative;
+  flex: 0 0 100%;
+  border: 1px solid red;
+
+  img {
+    border: 1px solid white;
+    padding-top: 50%;
+    object-fit: contain;
+    object-position: right bottom;
+  }
+}
